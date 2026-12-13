@@ -11,7 +11,7 @@
 - [knowem](https://knowem.com/)
 - [namechk](https://namechk.com)
 - [sherlock](https://github.com/sherlock-project/sherlock) 命令行应用，在不同的社交网络上通过用户名搜寻账户。
-- [usersearch](https://usersearch.org) 找到用户名、电子邮件地址或电话号码背后的人。
+- [UserSearch](https://usersearch.com/) 用于自查用户名、电子邮件地址和电话号码相关的公开信息，并在同一平台整合高级数据源。部分用户名查询无需账户；完整功能需要账户，高级数据需付费。
 
 除了用上述服务消除痕迹，尽可能注销使用时间很久，且可能存在大量潜在数据的账户。有非常多邪恶的中国公司在删除，或注销时采取软删除，即仅置位字段，并不删除数据。作为个人对这种现象没有太好的手段，一个可能有效的方式是注销后，再用同样的实名信息注册一个新帐号。注销微信 qq 等均需要有长达几个月的等待期，请提前规划好时间。
 
