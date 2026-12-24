@@ -25,6 +25,10 @@ brave://settings/?search=WebRTC
 
 https://support.brave.com/hc/en-us/articles/360017989132-How-do-I-change-my-Privacy-Settings-#webrtc
 
+Chrome、Edge 等其他 Chromium 浏览器的设置页面没有这一选项，只能通过企业策略 `WebRtcIPHandling` 或扩展修改。例如 VPN Leak Guard 扩展（源码公开，WebRTC 防护免费）会把 `webRTCIPHandlingPolicy` 设为 `disable_non_proxied_udp`，设置后可用上面的 browserleaks 页面复查：
+
+https://github.com/ricco020/vpn-leak-guard
+
 ---
 
 这次的事件给我们的启示是，要使用全局代理，不要分流。要在浏览器层面做 WebRTC 防护，或者使用 Tor 浏览器。
